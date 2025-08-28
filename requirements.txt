@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+faiss-cpu
+pypdf
+python-dotenv
+tiktoken
+jupyter
+notebook
